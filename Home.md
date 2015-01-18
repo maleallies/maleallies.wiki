@@ -1,0 +1,1 @@
+This wiki archives historical data on public figures only.
