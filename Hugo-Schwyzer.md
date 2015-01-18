@@ -1,0 +1,2 @@
+# Articles
+* [The Hugo Problem](http://www.lamag.com/features/the-hugo-problem/) March 26, 2014 ([archived](http://web.archive.org/web/20150118204635/http://www.lamag.com/longform/the-hugo-problem/) [page 2](http://web.archive.org/web/20150118204709/http://www.lamag.com/longform/the-hugo-problem/2/))
