@@ -1,5 +1,4 @@
-This wiki archives historical data on public figures only. These include:
-* [[Hugo Schwyzer]]
+This wiki archives historical data on public figures only. See the sidebar on the right.
 
 Inspirational articles:
 * [Thanks And All, But No Thanks: I Don’t Want Men in My Feminism](http://aroomofourown.org/thanks-and-all-but-no-thanks-i-dont-want-men-in-my-feminism/) JANUARY 4, 2014
