@@ -7,3 +7,4 @@ Inspirational articles:
 * [Thanks And All, But No Thanks: I Don’t Want Men in My Feminism](http://aroomofourown.org/thanks-and-all-but-no-thanks-i-dont-want-men-in-my-feminism/) JANUARY 4, 2014
 * [No, ‘female-appreciation’ is not the same thing as feminism](http://feministcurrent.com/8676/no-pharrell-williams-female-appreciation-is-not-the-same-thing-as-feminism/) February 27, 2014
 * [On stepping outside](http://glosswatch.com/2014/03/10/on-stepping-outside) March 10, 2014
+* [So You Want to Be a Male Feminist? Maybe Don’t.](http://nymag.com/thecut/2014/10/you-want-to-be-a-male-feminist-maybe-dont.html) October 10, 2014
