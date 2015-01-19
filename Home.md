@@ -8,3 +8,4 @@ Inspirational articles:
 * [No, ‘female-appreciation’ is not the same thing as feminism](http://feministcurrent.com/8676/no-pharrell-williams-female-appreciation-is-not-the-same-thing-as-feminism/) February 27, 2014
 * [On stepping outside](http://glosswatch.com/2014/03/10/on-stepping-outside) March 10, 2014
 * [So You Want to Be a Male Feminist? Maybe Don’t.](http://nymag.com/thecut/2014/10/you-want-to-be-a-male-feminist-maybe-dont.html) October 10, 2014
+* [For male allies and/or men seeking liberation](http://secretlyradical.blogspot.com/2015/01/for-male-allies.html) January 18, 2015
